@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Experimental. We are just trying this.** [Disclaimer](DISCLAIMER.md) · Kaspa Testnet-10 only; tKAS has no value.
 >
 > **This is a pre-run. Pre-run 25.** It is not the Wednesday run. It is not the Tuesday run. It is not pre-run 1 to 24 or pre-run 24 retry 1, and it does not edit their repos. A read does not start a runner.
@@ -54,3 +58,12 @@ The arm is in [RULES.md](RULES.md). [PLAYBOOK.md](PLAYBOOK.md) has the gates and
 A miss stays in this repo. A next attempt is a new repo and starts from this repo's lock file.
 
 **Part of [tn-master](https://github.com/STP-KAS/tn-master).** This pre-run is its own row.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
